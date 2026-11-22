@@ -64,15 +64,6 @@
 
 *RAICOM robotics events and CUMCM, plus research on wind-turbine aeroacoustics and disk covering.*
 
-## 精选项目 · Selected Projects
-
-| 代码 · Code | 书稿与索引 · Writing & Index |
-|---|---|
-| **[rougamorika.github.io](https://github.com/rougamorika/rougamorika.github.io)**<br>`React · Vite · TypeScript`<br>「肉夹馍旗舰店」博客：KaTeX 数学渲染、文章关系思维导图、自定义播放器、动漫风主题。 | **[Mathbook-Draft-ver](https://github.com/rougamorika/Mathbook-Draft-ver)**<br>`书稿 · 简体中文`<br>数学分析、线性代数与古典概率的思考书稿——不是传统习题集。 |
-| **[New-Concept-Signals](https://github.com/rougamorika/New-Concept-Signals)**<br>`Python`<br>用 Python 实现电子与信号概念的小型实验仓库。 | **[More on GitHub →](https://github.com/rougamorika?tab=repositories)**<br>`33 repos · 10 originals`<br>其余是 fork、课程与工具镜像；完整列表见仓库页。 |
-
-*The blog, a maths book draft, and a signal-experiment repo — the rest is in the repositories tab.*
-
 ## 技术栈 · Tech Stack
 
 | 分组 · Group | 内容 · Stack |
