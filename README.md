@@ -45,6 +45,14 @@
 > Yujun Li, Li Xu, **Zhenyue Zhou**, Jingjing Cai, Bo Tang, Xiaojing Zhu<br>
 > *International Journal of Green Energy*, 2026 · [Paper](https://www.tandfonline.com/eprint/XANSDUZHVAJ7GN8DPPIT/full?target=10.1080/15435075.2026.2737959)
 
+**圆盘覆盖问题 · Disk Covering Problem（2026）**
+
+我与 Yuao Zhang 合作研究用 11 至 20 个等大的圆盘覆盖单位圆盘所需的最小半径，研究过程中借助了 GPT。Yuao Zhang 负责证明（Proof），我（Zhenyue Zhou）负责复核（Review）。证明包已公开，待独立同行评审。Erich Friedman 教授的页面记录了这十个情形的结果和两人的署名。
+
+*GPT-assisted work on the minimum radius needed to cover the unit disk with 11–20 equal disks. Yuao Zhang developed the proofs (Proof), and Zhenyue Zhou reviewed them (Review). The public proof packages await independent peer review. Erich Friedman’s “Circles Covering Circles” page lists both names for these ten cases.*
+
+[GitHub 证明包 · Proof Packages](https://github.com/VonEquinox/DiskCoveringSolve/) · [Friedman 教授的记录 · Circles Covering Circles](https://erich-friedman.github.io/packing/circovcir/)
+
 **竞赛 · Competitions**
 
 | 年份 · Year | 比赛 · Competition | 结果 · Result |
@@ -54,7 +62,7 @@
 | 2025 | 睿抗机器人大赛 · 协作机械臂虚实结合挑战赛（上海市赛区） | 三等奖 · 3rd Prize |
 | 2025 | 全国大学生数学建模竞赛 CUMCM（上海赛区） | 三等奖 · 3rd Prize |
 
-*RAICOM robotics events and CUMCM, plus a 2026 paper on trailing-edge serrations for vertical-axis wind turbines.*
+*RAICOM robotics events and CUMCM, plus research on wind-turbine aeroacoustics and disk covering.*
 
 ## 精选项目 · Selected Projects
 
