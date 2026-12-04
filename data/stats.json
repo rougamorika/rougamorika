@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T10:06:13+08:00",
+  "generated_at": "2026-12-04T12:10:21+08:00",
   "timezone": "Asia/Shanghai",
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "user": {
     "login": "rougamorika",
     "name": "Rougamo is just A Rougamo",
@@ -10,7 +10,7 @@
     "blog": "https://rougamorika.github.io/",
     "location": "Yokohama,Japan",
     "email": null,
-    "public_repos": 35,
+    "public_repos": 36,
     "followers": 8,
     "following": 12,
     "created_at": "2023-11-09",
@@ -19,9 +19,9 @@
   },
   "contrib": {
     "first_date": "2023-01-01",
-    "last_date": "2026-12-03",
-    "total": 331,
-    "active_days": 73,
+    "last_date": "2026-12-04",
+    "total": 332,
+    "active_days": 74,
     "longest_streak": {
       "days": 9,
       "start": "2025-03-10",
@@ -32,12 +32,12 @@
       "date": "2025-03-10",
       "count": 29
     },
-    "avg_per_active_day": 4.53,
+    "avg_per_active_day": 4.49,
     "years": {
       "2023": 9,
       "2024": 3,
       "2025": 254,
-      "2026": 65
+      "2026": 66
     }
   },
   "calendar": [
@@ -5771,6 +5771,10 @@
     },
     {
       "date": "2026-12-03",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
       "count": 0
     }
   ],
@@ -7725,8 +7729,8 @@
         },
         {
           "date": "2026-12-03",
-          "count": 0,
-          "level": 0
+          "count": 1,
+          "level": 1
         },
         {
           "date": "2026-12-04",
@@ -7788,21 +7792,21 @@
     },
     {
       "month": "2026-12",
-      "count": 0
+      "count": 1
     }
   ],
   "weekdays": {
     "Mon": 73,
     "Tue": 46,
     "Wed": 70,
-    "Thu": 41,
+    "Thu": 42,
     "Fri": 21,
     "Sat": 57,
     "Sun": 23
   },
   "levels": {
     "0": 1360,
-    "1": 37,
+    "1": 38,
     "2": 18,
     "3": 9,
     "4": 9
@@ -7890,7 +7894,7 @@
     ]
   },
   "repos": {
-    "total": 35,
+    "total": 36,
     "public_nonfork": 12,
     "stars": 1,
     "forks": 3,
@@ -7946,6 +7950,20 @@
     ],
     "all": [
       {
+        "name": "colab-account-changer",
+        "url": "https://github.com/rougamorika/colab-account-changer",
+        "description": "A secure multi-account switcher for Google Colab CLI",
+        "language": "",
+        "stars": 0,
+        "forks": 0,
+        "size": 756,
+        "fork": true,
+        "topics": [],
+        "updated_at": "2026-12-02",
+        "created_at": "2026-12-03",
+        "homepage": ""
+      },
+      {
         "name": "SUEP-CCHP-Course-Design",
         "url": "https://github.com/rougamorika/SUEP-CCHP-Course-Design",
         "description": "SUEP三联产课程设计留档",
@@ -7966,7 +7984,7 @@
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "size": 94,
+        "size": 95,
         "fork": false,
         "topics": [
           "dashboard",
@@ -7976,7 +7994,7 @@
           "python",
           "svg"
         ],
-        "updated_at": "2026-12-01",
+        "updated_at": "2026-12-03",
         "created_at": "2026-11-10",
         "homepage": "https://rougamorika.github.io"
       },
@@ -8453,9 +8471,10 @@
       "PullRequestEvent": 6,
       "CreateEvent": 4,
       "PushEvent": 3,
-      "WatchEvent": 1
+      "WatchEvent": 2,
+      "ForkEvent": 1
     },
-    "count": 14
+    "count": 16
   },
   "blog": {
     "articles": [],
