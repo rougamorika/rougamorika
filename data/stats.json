@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T19:51:32+08:00",
+  "generated_at": "2026-12-06T19:47:35+08:00",
   "timezone": "Asia/Shanghai",
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "user": {
     "login": "rougamorika",
     "name": "Rougamo is just A Rougamo",
@@ -19,7 +19,7 @@
   },
   "contrib": {
     "first_date": "2023-01-01",
-    "last_date": "2026-12-05",
+    "last_date": "2026-12-06",
     "total": 332,
     "active_days": 74,
     "longest_streak": {
@@ -5780,49 +5780,16 @@
     {
       "date": "2026-12-05",
       "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0
     }
   ],
   "heatmap": {
-    "start": "2025-11-30",
-    "end": "2026-12-05",
+    "start": "2025-12-07",
+    "end": "2026-12-12",
     "weeks": [
-      [
-        {
-          "date": "2025-11-30",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-01",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-02",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-03",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-12-07",
@@ -7746,6 +7713,43 @@
           "count": 0,
           "level": 0
         }
+      ],
+      [
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-08",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-09",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-10",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-11",
+          "count": 0,
+          "level": 0
+        },
+        {
+          "date": "2026-12-12",
+          "count": 0,
+          "level": 0
+        }
       ]
     ]
   },
@@ -7809,7 +7813,7 @@
     "Sun": 23
   },
   "levels": {
-    "0": 1361,
+    "0": 1362,
     "1": 38,
     "2": 18,
     "3": 9,
@@ -7988,7 +7992,7 @@
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "size": 108,
+        "size": 109,
         "fork": false,
         "topics": [
           "dashboard",
@@ -7998,7 +8002,7 @@
           "python",
           "svg"
         ],
-        "updated_at": "2026-12-04",
+        "updated_at": "2026-12-05",
         "created_at": "2026-11-10",
         "homepage": "https://rougamorika.github.io"
       },
