@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:18:26+08:00",
+  "generated_at": "2026-12-29T18:51:46+08:00",
   "timezone": "Asia/Shanghai",
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "user": {
     "login": "rougamorika",
     "name": "Rougamo is just A Rougamo",
@@ -19,7 +19,7 @@
   },
   "contrib": {
     "first_date": "2023-01-01",
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "total": 336,
     "active_days": 76,
     "longest_streak": {
@@ -5872,6 +5872,10 @@
     {
       "date": "2026-12-28",
       "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0
     }
   ],
   "heatmap": {
@@ -7901,7 +7905,7 @@
     "Sun": 23
   },
   "levels": {
-    "0": 1382,
+    "0": 1383,
     "1": 39,
     "2": 19,
     "3": 9,
@@ -8104,7 +8108,7 @@
           "python",
           "svg"
         ],
-        "updated_at": "2026-12-27",
+        "updated_at": "2026-12-28",
         "created_at": "2026-11-10",
         "homepage": "https://rougamorika.github.io"
       },
@@ -8578,14 +8582,13 @@
   "events": {
     "window": "last ~90 days public events",
     "types": {
-      "PullRequestEvent": 6,
       "CreateEvent": 4,
-      "WatchEvent": 3,
       "ForkEvent": 2,
-      "PushEvent": 2,
-      "ReleaseEvent": 1
+      "WatchEvent": 2,
+      "ReleaseEvent": 1,
+      "PushEvent": 1
     },
-    "count": 18
+    "count": 10
   },
   "blog": {
     "articles": [],
